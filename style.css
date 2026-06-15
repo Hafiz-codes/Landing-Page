@@ -1,0 +1,137 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+.navbar{
+    height: 100px;
+    width: 85%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+.navbar h1 i{
+    color: rgb(15, 64, 120);
+
+}
+
+.navbarlinks a{
+    margin: 0px 20px;
+    text-decoration: none;
+     color: rgb(15, 64, 120);
+}
+
+.navbar .nav-button button{
+      background-color: rgb(15, 64, 120);
+      color: white;
+      font-weight: 600;
+      border: none;
+     padding: 10px 20px;
+      border-radius: 5px;
+}
+
+/* Hero Section Design */
+
+.hero {
+    width: 85%;
+    margin: auto;
+    height: calc(100vh - 100px);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 100px;
+}
+
+.lefthero h3{
+         color: rgb(15, 64, 120);
+}
+.lefthero h1{
+    font-size: 3rem;
+}
+.lefthero p{
+    line-height: 21px;
+    margin: 15px 0px;
+    font-size: 0.95rem;
+}
+
+.lefthero button {
+    background-color: rgb(15, 64, 120);
+      color: white;
+      font-weight: 600;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 5px;
+}
+.righthero img {
+    height: 350px;
+    width: 350px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 20px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+.lefthero h3{
+    animation: fadeUp 0.8s ease forwards;
+    opacity: 0;
+}
+
+.lefthero h1{
+    animation: fadeUp 0.8s ease forwards 0.3s;
+    opacity: 0;
+}
+
+.lefthero p{
+    animation: fadeUp 0.8s ease forwards 0.6s;
+    opacity: 0;
+}
+
+.lefthero button{
+    animation: fadeUp 0.8s ease forwards 0.9s;
+    opacity: 0;
+}
+
+.righthero img{
+    animation: zoomIn 1.2s ease forwards;
+    opacity: 1;
+}
+
+/* Keyframes */
+@keyframes fadeUp{
+    from{
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to{
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes zoomIn{
+    from{
+        opacity: 0;
+        transform: scale(0.8);
+    }
+    to{
+        opacity: 1;
+        transform: scale(1);
+    }
+}
